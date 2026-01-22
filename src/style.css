@@ -58,7 +58,7 @@ nav a:hover {
 
 #pfp img {
   max-width: 300px;
-  border-radius: 120px;
+  border-radius: 100%;
 }
 
 /* Bio section */
@@ -67,7 +67,7 @@ nav a:hover {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  margin : 0% 18% 0% 18%;
+  /* margin : 0% 18% 0% 18%; */
 }
 
 #bio h1 {
@@ -103,10 +103,34 @@ nav a:hover {
   #posts ul {
     grid-template-columns: 1fr 1fr;
   }
+  #bio {
+    max-width: 500px;
+  }
+  #try {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+  }
+  #pfp img {
+    width: 300px;
+    border-radius: 120px;
+  }
 }
 
 @media (min-width: 992px){
   #posts ul {
     grid-template-columns: repeat(3, 1fr);
+  }
+  #bio {
+    max-width: 500px;
+  }
+  #try {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+  }
+  #pfp img {
+    width: 300px;
+    border-radius: 120px;
   }
 }
